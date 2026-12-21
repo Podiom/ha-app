@@ -1,5 +1,38 @@
 # Changelog
 
+## 0.1.501 - 2026-12-21
+
+- fix(core): validate agent effort on create and update (#569)
+- fix(logging): do not rotate active log on same day reopen after Close (#570)
+- fix(core): reject a blank title in UpdateTask (#571)
+- fix(usage): clear stale fetch errors on passive updates (#572)
+- fix(store): exclude resolved notifications from the attention badge (#573)
+- fix(usage): keep skipped refreshes from extending backoff (#574)
+- fix(core): validate goal memory fields in a stable order (#575)
+- fix(core): offer fallback entries listed before the default target (#576)
+
+### Bundled versions
+
+- BUILD_FROM: ghcr.io/hassio-addons/debian-base:9.3.0
+- NODE_MAJOR: 22
+- CLAUDE_CODE_VERSION: 2.1.201
+- CODEX_VERSION: 0.142.5
+- MCP_PROXY_VERSION: 0.12.0
+- UV_VERSION: 0.11.26
+- TTYD_VERSION: 1.7.7
+- GO_VERSION: 1.26.5
+- RUSTUP_INIT_VERSION: 1.29.0
+- RUST_VERSION: 1.97.1
+- SWIFTLY_VERSION: 1.1.3
+- SWIFT_VERSION: 6.3.3
+- SWIFTLY_PLATFORM: debian12
+- PYTHON_VERSION: 3.14.6
+
+> Compare with the previous entry for CLI version drift; CLI flags
+> Podiom depends on (e.g. --mcp-config, --add-dir, --profile) are
+> version-sensitive.
+
+
 ## 0.1.493 - 2026-12-20
 
 - fix(usage): read chatgpt_base_url only from the TOML root table (#568)
