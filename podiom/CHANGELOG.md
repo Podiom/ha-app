@@ -1,5 +1,38 @@
 # Changelog
 
+## 0.1.522 - 2026-12-23
+
+- fix(tools): refuse archive entries that escape dest through a symlink (#606)
+- fix(skills): report conflict for differing symlinked skill in relink (#613)
+- fix(github): paginate repository listing (#612)
+- fix(onboard): support EDITOR values with arguments (#609)
+- fix(adapter): record billed usage on rate-limited and signed-out Claude runs (#611)
+- fix(onboard): trim underscores from the ends of agent names (#616)
+- fix(adapter): preserve Claude JSON array answers in the transcript (#610)
+- fix(github): bound the repository listing page loop (#618)
+
+### Bundled versions
+
+- BUILD_FROM: ghcr.io/hassio-addons/debian-base:9.3.0
+- NODE_MAJOR: 22
+- CLAUDE_CODE_VERSION: 2.1.201
+- CODEX_VERSION: 0.142.5
+- MCP_PROXY_VERSION: 0.12.0
+- UV_VERSION: 0.11.26
+- TTYD_VERSION: 1.7.7
+- GO_VERSION: 1.26.5
+- RUSTUP_INIT_VERSION: 1.29.0
+- RUST_VERSION: 1.97.1
+- SWIFTLY_VERSION: 1.1.3
+- SWIFT_VERSION: 6.3.3
+- SWIFTLY_PLATFORM: debian12
+- PYTHON_VERSION: 3.14.6
+
+> Compare with the previous entry for CLI version drift; CLI flags
+> Podiom depends on (e.g. --mcp-config, --add-dir, --profile) are
+> version-sensitive.
+
+
 ## 0.1.514 - 2026-12-22
 
 - fix(projects): trim configured branch prefixes (#605)
