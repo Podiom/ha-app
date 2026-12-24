@@ -1,5 +1,42 @@
 # Changelog
 
+## 0.1.534 - 2026-12-24
+
+- fix(providercheck): scope native login to the global profile (#614)
+- fix(gateway): fail when the gateway token file cannot be read (#632)
+- fix(marketplace): stop same-named skills from different repos overwritin (#615)
+- fix(git): allow slow fast-forward syncs (#629)
+- fix(updater): require force for clean source builds (#628)
+- chore(deps-dev): bump vite from 6.4.5 to 6.4.6 (#617)
+- fix(client): allow daemon updates to finish (#633)
+- fix(client): allow manual dreams to finish (#631)
+- fix(tokenmeter): re-baseline when external window movement exceeds threshold (#627)
+- fix(exec): kill the whole process group when a command is cancelled (#634)
+- fix(autostart): preserve spaces in systemd storage paths (#630)
+- docs(cli): mention clean source builds in the update apply --force help (#635)
+
+### Bundled versions
+
+- BUILD_FROM: ghcr.io/hassio-addons/debian-base:9.3.0
+- NODE_MAJOR: 22
+- CLAUDE_CODE_VERSION: 2.1.201
+- CODEX_VERSION: 0.142.5
+- MCP_PROXY_VERSION: 0.12.0
+- UV_VERSION: 0.11.26
+- TTYD_VERSION: 1.7.7
+- GO_VERSION: 1.26.5
+- RUSTUP_INIT_VERSION: 1.29.0
+- RUST_VERSION: 1.97.1
+- SWIFTLY_VERSION: 1.1.3
+- SWIFT_VERSION: 6.3.3
+- SWIFTLY_PLATFORM: debian12
+- PYTHON_VERSION: 3.14.6
+
+> Compare with the previous entry for CLI version drift; CLI flags
+> Podiom depends on (e.g. --mcp-config, --add-dir, --profile) are
+> version-sensitive.
+
+
 ## 0.1.522 - 2026-12-23
 
 - fix(tools): refuse archive entries that escape dest through a symlink (#606)
