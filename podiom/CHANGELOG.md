@@ -1,5 +1,48 @@
 # Changelog
 
+## 0.1.572 - 2026-12-30
+
+- chore(deps-dev): bump tar from 8.1.8 to 8.2.3 (#716)
+- fix(cli): accept -y for update apply (#684)
+- fix(cli): sort token usage rows by name when totals tie (#685)
+- fix: reset pending tokens at first usage snapshot (#686)
+- fix(core): lock profile lookups against SetProfiles (#687)
+- fix(adapter): read Codex subAgent key with camelCase (#689)
+- fix(server): preserve context usage when rebinding the same project (#692)
+- fix(server): remove goal schedules when notification marks done (#693)
+- fix(core): include attached photos in fallback session names (#694)
+- fix(core): re-link .claude/skills on agent update (#695)
+- fix(mcp): emit type key for HTTP servers in Claude config (#696)
+- fix(server): keep created_at when rotating a credential (#708)
+- fix(tools): accept an archive's own root entry (#709)
+- fix(server): resolve prompt notifications after WebSocket decisions (#715)
+- fix(core): pass core logger to unattended one-shot relay (#704) (#712)
+- fix(core): validate goal on task update (#702) (#705)
+- fix(mcp): accept large SSE tool-list responses (#706)
+- fix(cli): honor ends_turn when answering chat questions (#707)
+
+### Bundled versions
+
+- BUILD_FROM: ghcr.io/hassio-addons/debian-base:9.3.0
+- NODE_MAJOR: 22
+- CLAUDE_CODE_VERSION: 2.1.201
+- CODEX_VERSION: 0.142.5
+- MCP_PROXY_VERSION: 0.12.0
+- UV_VERSION: 0.11.26
+- TTYD_VERSION: 1.7.7
+- GO_VERSION: 1.26.5
+- RUSTUP_INIT_VERSION: 1.29.0
+- RUST_VERSION: 1.97.1
+- SWIFTLY_VERSION: 1.1.3
+- SWIFT_VERSION: 6.3.3
+- SWIFTLY_PLATFORM: debian12
+- PYTHON_VERSION: 3.14.6
+
+> Compare with the previous entry for CLI version drift; CLI flags
+> Podiom depends on (e.g. --mcp-config, --add-dir, --profile) are
+> version-sensitive.
+
+
 ## 0.1.553 - 2026-12-27
 
 - fix(marketplace): keep the pinned revision when merging skill results (#663)
