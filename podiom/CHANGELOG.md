@@ -1,5 +1,40 @@
 # Changelog
 
+## 0.1.582 - 2026-12-31
+
+- fix(marketplace): keep pre-install skill file reads inside the skill (#723)
+- fix(core): mark goal run failed when SetGoalRunTurn errors (#701) (#711)
+- fix(usage): fall back for expired Retry-After values (#725)
+- fix(projects): generate valid task branch slugs (#727)
+- fix(usage): retain cached windows missing from passive events (#729)
+- fix(client): don't time out agent deletion after 5s (#719) (#730)
+- fix(notify): include pending agent questions in unresolved notifications (#731)
+- fix(tools): skip the major-version element when naming a go install binary (#722) (#732)
+- fix(web): use randomID when starting and resuming About You interviews (#736)
+- chore(deps-dev): bump minimatch from 11.0.10 to 11.0.31 (#717)
+
+### Bundled versions
+
+- BUILD_FROM: ghcr.io/hassio-addons/debian-base:9.3.0
+- NODE_MAJOR: 22
+- CLAUDE_CODE_VERSION: 2.1.201
+- CODEX_VERSION: 0.142.5
+- MCP_PROXY_VERSION: 0.12.0
+- UV_VERSION: 0.11.26
+- TTYD_VERSION: 1.7.7
+- GO_VERSION: 1.26.5
+- RUSTUP_INIT_VERSION: 1.29.0
+- RUST_VERSION: 1.97.1
+- SWIFTLY_VERSION: 1.1.3
+- SWIFT_VERSION: 6.3.3
+- SWIFTLY_PLATFORM: debian12
+- PYTHON_VERSION: 3.14.6
+
+> Compare with the previous entry for CLI version drift; CLI flags
+> Podiom depends on (e.g. --mcp-config, --add-dir, --profile) are
+> version-sensitive.
+
+
 ## 0.1.572 - 2026-12-30
 
 - chore(deps-dev): bump tar from 8.1.8 to 8.2.3 (#716)
