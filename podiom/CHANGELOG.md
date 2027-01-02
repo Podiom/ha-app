@@ -1,5 +1,38 @@
 # Changelog
 
+## 0.1.602 - 2027-01-02
+
+- fix(mcp): preserve wrapped Codex arguments and environment tables on import (#764)
+- fix(core): return roadmap tasks to in progress on plan approval (#765)
+- fix(server): clear schedule questions using the deleted file’s stem (#767)
+- fix(core): preserve failed grant cause in stateless review (#768)
+- fix(core): reopen a goal only once its memory is repaired (#769)
+- fix(tools): keep a tool's provenance when it is reinstalled (#770)
+- fix(server): keep the original author when a credential is rotated (#766)
+- fix(server): resolve schedule question notifications after dashboard answer (#763)
+
+### Bundled versions
+
+- BUILD_FROM: ghcr.io/hassio-addons/debian-base:9.3.0
+- NODE_MAJOR: 22
+- CLAUDE_CODE_VERSION: 2.1.201
+- CODEX_VERSION: 0.142.5
+- MCP_PROXY_VERSION: 0.12.0
+- UV_VERSION: 0.11.26
+- TTYD_VERSION: 1.7.7
+- GO_VERSION: 1.26.5
+- RUSTUP_INIT_VERSION: 1.29.0
+- RUST_VERSION: 1.97.1
+- SWIFTLY_VERSION: 1.1.3
+- SWIFT_VERSION: 6.3.3
+- SWIFTLY_PLATFORM: debian12
+- PYTHON_VERSION: 3.14.6
+
+> Compare with the previous entry for CLI version drift; CLI flags
+> Podiom depends on (e.g. --mcp-config, --add-dir, --profile) are
+> version-sensitive.
+
+
 ## 0.1.594 - 2027-01-01
 
 - chore(deps): bump golang.org/x/text from 0.37.0 to 0.39.0 (#744)
